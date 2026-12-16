@@ -1,0 +1,58 @@
+sealed_qsynth 500 expressions, 432 new, 409 different new functions | overlap flags agree True | grouping agrees False
+sealed_syntia 320 expressions, 140 new, 79 different new functions | overlap flags agree True | grouping agrees True
+sealed_qsynth target never above the published cost: True | published answers that differ from their source: 0
+sealed_syntia target never above the published cost: True | published answers that differ from their source: 0
+100040 answers, 2040 different; 0 differ from their source on my 700 inputs; answer costs that disagree 0; source costs that disagree 13542
+differ: []
+
+sealed_qsynth new functions: % matched | mean cost | mean operations used per expression
+  COUNTS      seeds 10   88.94    6.16      10806
+  DIRECT      seeds 10   92.82    5.44      31982
+  DIRECTB     seeds 10   92.71    5.46      39975
+  ENUM        seeds 10   92.92    5.63      10821
+  FROZEN      seeds  3   88.04    5.80      11867
+  G0          seeds 10   83.63    5.99      11179
+  G1          seeds  3   87.50    5.82      11863
+  G3          seeds 10   87.64    5.83      11937
+  G5          seeds 10   87.85    5.83      11927
+  HAND        seeds  3   90.74    5.88      10797
+  PLAIN       seeds  3   88.27    5.84      12031
+  READALL     seeds 10   87.55    5.80      12291
+  SAMEBOOK    seeds 10   87.57    5.83      11900
+  SMALL       seeds 10   87.04    5.84      13257
+  SMALLENUM   seeds 10   90.51    5.71      10908
+
+sealed_syntia new functions: % matched | mean cost | mean operations used per expression
+  COUNTS      seeds 10   99.14    2.08        189
+  DIRECT      seeds 10   99.29    2.06      38608
+  DIRECTB     seeds 10   99.29    2.06      39853
+  ENUM        seeds 10   99.29    2.06        184
+  FROZEN      seeds  3  100.00    2.06        219
+  G0          seeds 10   99.29    2.06        185
+  G1          seeds  3  100.00    2.06        219
+  G3          seeds 10   99.86    2.07        223
+  G5          seeds 10   99.86    2.07        222
+  HAND        seeds  3   99.29    2.06        185
+  PLAIN       seeds  3  100.00    2.06        224
+  READALL     seeds 10   99.86    2.07        241
+  SAMEBOOK    seeds 10   99.86    2.07        220
+  SMALL       seeds 10   99.86    2.07        288
+  SMALLENUM   seeds 10   99.29    2.06        184
+
+PLANNED (tightened target)
+  T1 G5 - ENUM: -5.07 [-7.83, -2.48] Holm p 0.0012 seeds up 0/10 => NOT SUPPORTED, gain of 3 ruled out
+  T2 G5 - DIRECT: -4.98 [-7.84, -2.15] Holm p 0.0025 seeds up 0/10 => NOT SUPPORTED, gain of 3 ruled out
+  T3 G5 - SAMEBOOK: +0.28 [-0.26, +0.83] Holm p 1 seeds up 7/10 => NOT SUPPORTED, gain of 3 ruled out
+  T4 G5 - COUNTS: -1.09 [-3.74, +1.51] Holm p 1 seeds up 1/10 => NOT SUPPORTED, gain of 3 ruled out
+  T5 G5 - G3: +0.21 [-0.27, +0.69] Holm p 1 seeds up 5/10 => NOT SUPPORTED, gain of 3 ruled out
+  T6 SMALL - DIRECTB: -5.67 [-8.28, -3.21] Holm p 0.00012 seeds up 0/10 => NOT SUPPORTED, gain of 3 ruled out
+  reading rule for T6, SMALL - SMALLENUM: -3.47 [-5.44, -1.58] => 'practice was repaid' allowed only if T6 supported: False
+
+sensitivity: published answers as they are
+  T1 G5 - ENUM: -5.35 [-7.68, -3.25] Holm p 6e-05 seeds up 0/10 => NOT SUPPORTED, gain of 3 ruled out
+  T2 G5 - DIRECT: -6.71 [-9.14, -4.49] Holm p 6e-05 seeds up 0/10 => NOT SUPPORTED, gain of 3 ruled out
+  T3 G5 - SAMEBOOK: +0.32 [-0.07, +0.79] Holm p 0.18 seeds up 8/10 => NOT SUPPORTED, gain of 3 ruled out
+  T4 G5 - COUNTS: -2.11 [-4.24, -0.10] Holm p 0.1 seeds up 0/10 => NOT SUPPORTED, gain of 3 ruled out
+  T5 G5 - G3: +0.44 [+0.09, +0.87] Holm p 0.094 seeds up 7/10 => NOT SUPPORTED, gain of 3 ruled out
+  T6 SMALL - DIRECTB: -6.97 [-9.26, -4.88] Holm p 6e-05 seeds up 0/10 => NOT SUPPORTED, gain of 3 ruled out
+  reading rule for T6, SMALL - SMALLENUM: -3.50 [-5.19, -1.99] => 'practice was repaid' allowed only if T6 supported: False

@@ -1,6 +1,6 @@
 # PROOFOPT-1: does practice pay for itself when simplifying integer formulas?
 
-**Status: plan locked, sealed test not yet scored. There is no result yet.**
+**Result: no. On unfamiliar formulas, five generations of practice scored 5 points below blind search with the same work (87.9% against 92.9%), and repeating the cycle added nothing. None of the six planned tests is supported.** See [results/](results/README.md) for the numbers, the checks and the likely reason.
 
 A program simplifies 64-bit formulas that mix arithmetic and bitwise operators. It first practises on other formulas, notes which small functions keep turning up, and uses them to decide what to build next. This study asks whether that beats blind search and never practising, how few tasks repay the practice (in operations and in CPU time), and whether repeating the cycle helps.
 
@@ -8,6 +8,7 @@ A program simplifies 64-bit formulas that mix arithmetic and bitwise operators. 
 - `opt.cpp`: the engine. `final.sh`: the sealed runs. `check.py`, `analyze.py`, `score.sh`: the scoring
 - `prove.py`, `prove_all.py`, `lean/`: proofs that an answer equals its source for every 64-bit input
 - `development/`: the runs behind the development table in the plan
+- [results/](results/README.md): the outcome. `runs/sealed/`: every raw answer
 - `FREEZE.sha256`: fingerprints of everything locked
 
 ## Limits

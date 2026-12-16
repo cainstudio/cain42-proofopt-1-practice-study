@@ -1,0 +1,9 @@
+start book 1600, work 3926
+round 1: combined 523 of 1600, new 704492, book 706093, deepest 5, work 1200006
+round 2: combined 740 of 395434, new 671293, book 1377386, deepest 5, work 2400006
+round 3: combined 907 of 394296, new 634350, book 2011736, deepest 5, work 3600004
+round 4: combined 1046 of 393616, new 626683, book 2638419, deepest 5, work 4800004
+round 5: combined 1170 of 393146, new 710150, book 3348569, deepest 5, work 6000002
+practice work 6000002, test work 5504309
+cpu start 0.10 practice 3.63 test 5.24
+cpu 8.73 user 0.26 system seconds, peak memory 234748 kB

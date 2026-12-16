@@ -1,0 +1,14 @@
+start book 1600, work 3926
+  read 86, scored 1912
+round 1: combined 513 of 7390, new 773251, book 780913, deepest 11, work 1200002
+  read 86, scored 2088
+round 2: combined 649 of 7523, new 715470, book 1497735, deepest 11, work 2400004
+  read 100, scored 2472
+round 3: combined 755 of 7480, new 749651, book 2248083, deepest 11, work 3600005
+  read 95, scored 2567
+round 4: combined 857 of 7528, new 699544, book 2948148, deepest 11, work 4800006
+  read 71, scored 2308
+round 5: combined 880 of 7590, new 742071, book 3690676, deepest 11, work 6000002
+practice work 6000002, test work 5974257
+cpu start 0.11 practice 2.95 test 6.01
+cpu 8.80 user 0.31 system seconds, peak memory 239732 kB
